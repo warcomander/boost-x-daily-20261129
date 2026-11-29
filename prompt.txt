@@ -1,0 +1,8 @@
+Build a submission repo for the make.fun Boost-X Daily bounty
+(boost-x-daily-20261129-0000, 29 Nov 2026): a public repo with main.ts
+(Node 22, standard library only, no network) at the root that validates
+POSTS.json (an object with a posts array of X status URLs) and copies it
+to /output/POSTS.json, plus POSTS.json naming the 4 verified quote posts
+from @elvanorico2811, each quoting a different @makefunai pool post and
+carrying make.fun, @makefunai, and play code makefun-beanie-guppy-sugar.
+MIT license.
